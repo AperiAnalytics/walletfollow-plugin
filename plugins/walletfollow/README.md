@@ -1,5 +1,7 @@
 # WalletFollow
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-aperianalytics-walletfollow-plugin-bbbc3bbe/badge.svg)](https://www.tensorblock.co/mcp/servers/github-aperianalytics-walletfollow-plugin-bbbc3bbe)
+
 Research Hyperliquid wallets, market observations, published copy portfolios and permitted own-account reports through the WalletFollow API. The package includes two skills and one hosted OAuth MCP connection at `https://mcp.walletfollow.ai/mcp`.
 
 ![WalletFollow](assets/walletfollow.svg)
